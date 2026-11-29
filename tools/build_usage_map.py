@@ -29,7 +29,9 @@ The usage pass runs before the other passes, so a pre-2009 spelling in Y is
 corrected by the era and loan passes automatically.
 
 A rule gets `nosfx` when X is the beginning of a real word or of Y: without
-it, the suffix engine would read the rest of that word as a suffix.
+it, the suffix engine would read the rest of that word as a suffix. It also
+gets `nosfx` when X is Y with its final ا/ە raised to ى (سېلىنچى for سېلىنچا):
+the bare X is the error, but X+suffix is Y correctly inflected (سېلىنچىسى).
 
     python tools/build_usage_map.py --vol1990 izahliq_lughet_1990s_v1.xlsx ... \
         [--reviewed toghrisi_pairs_1990s.xlsx] [--xlsx usage_map_review.xlsx]
@@ -48,6 +50,7 @@ LETTERS = re.compile(r'[\u0620-\u06ff]')
 SNAP = os.path.join(ROOT, 'tests', 'data', 'lexicon_snapshot.tsv.gz')
 OUT = os.path.join(ROOT, 'normalizer', 'usage_map.tsv')
 OVERRIDES = os.path.join(ROOT, 'tools', 'usage_target_overrides.tsv')
+WEB = os.path.join(ROOT, 'tools', 'usage_web_pairs.tsv')
 
 
 def clean(s):
@@ -103,7 +106,14 @@ def main():
         for r in ws.iter_rows(min_row=2, values_only=True):
             m = PAIR.match(str(r[1] or ''))
             if m:
-                pairs.append(dict(row_id=r[0], wrong=clean(m.group(1)), right1990=clean(m.group(2))))
+                pairs.append(dict(row_id=r[0], wrong=clean(m.group(1)), right1990=clean(m.group(2)),
+                                  origin=f'[2] {r[0]}'))
+    if os.path.exists(WEB):
+        with open(WEB, encoding='utf-8') as fh:
+            for r in csv.DictReader((l for l in fh if not l.startswith('#')), delimiter='\t',
+                                    quoting=csv.QUOTE_NONE):
+                pairs.append(dict(row_id=r['row'], wrong=clean(r['wrong']), right1990=clean(r['correct']),
+                                  origin=f"web {r['row']}"))
 
     overrides = {}
     if os.path.exists(OVERRIDES):
@@ -118,10 +128,31 @@ def main():
     for p in pairs:
         targets[p['wrong']].add(p['right1990'])
 
+    words = sorted(set(forms) | set(parts))   # headwords and the words inside them
+
     def prefix_of_word(w):
         import bisect
-        i = bisect.bisect_right(forms, w)
-        return i < len(forms) and forms[i].startswith(w) and forms[i] != w
+        i = bisect.bisect_right(words, w)
+        return i < len(words) and words[i].startswith(w) and words[i] != w
+
+    verbs = {}                     # verb stems: بولماق -> بول
+    for f, r in lex.items():
+        for inf in ('ماق', 'مەك'):
+            if f.endswith(inf) and len(f) > len(inf) + 1 and ' ' not in f:
+                verbs.setdefault(f[:-len(inf)], r)
+
+    def stem_of(y):
+        # longest attested headword or verb stem that y begins with,
+        # leaving at least one letter and at most 10 for the inflection
+        for k in range(len(y) - 1, max(2, len(y) - 11), -1):
+            if y[:k] in lex or y[:k] in verbs:
+                return y[:k]
+        return None
+
+    def raised_form(w, y):
+        # X is Y with its final ا/ە raised (سېلىنچى / سېلىنچا): wrong when
+        # bare, but X+suffix is the correct inflection of Y (سېلىنچىسى).
+        return y[-1:] in ('ا', 'ە') and w == y[:-1] + 'ى'
 
     rules = []
     for p in pairs:
@@ -130,6 +161,12 @@ def main():
         p['right_2009'] = y_norm
         ev = lex.get(y_norm)
         p['evidence'] = f"{ev['source']} {ev['row_id']}" if ev else ''
+        if not ev and p['origin'].startswith('web'):
+            # The web list gives inflected forms (ئاھالىسىگە); attest the stem.
+            st = stem_of(y_norm)
+            if st:
+                ev = lex.get(st) or verbs.get(st)
+                p['evidence'] = f"stem {st}: {ev['source']} {ev['row_id']}"
         p['evidence_scan'] = ev['scan'] if ev else ''
         p['evidence_verified'] = ('yes' if ev['status'] == 'verified' else 'no') if ev else ''
         p['note'] = notes.get(p['row_id'], '')
@@ -154,7 +191,7 @@ def main():
             d = ('HOLD', 'UNATTESTED', '')
         else:
             d = ('INCLUDE', '', '')
-            if y_norm.startswith(w) or prefix_of_word(w):
+            if y_norm.startswith(w) or prefix_of_word(w) or raised_form(w, y_norm):
                 p['flags'] = 'nosfx'
         p['decision'], p['reason'], p['detail'] = d
         if d[0] == 'INCLUDE':
@@ -170,8 +207,10 @@ def main():
         fh.write('# usage_map.tsv — common misuses and their correct forms (OPT-IN: --usage)\n'
                  '# PASS 0, before calque -> era -> imla_loan, so pre-2009 spellings in the\n'
                  '# replacements are normalized by passes 2-3.\n'
-                 '# Source: the توغرىسى entries of [2], each target attested in [4] or [1]\n'
-                 '# after normalization. Row ids per rule: normalizer/provenance.tsv.\n'
+                 '# Sources: the توغرىسى entries of [2], and a list of common misspellings\n'
+                 '# circulated online (tools/usage_web_pairs.tsv). Each target is attested in\n'
+                 '# [4] or [1] after normalization (web pairs: the target or its stem).\n'
+                 '# Origin and evidence per rule: normalizer/provenance.tsv.\n'
                  '# Generated by tools/build_usage_map.py; review there, not here.\n'
                  f'# {len(uniq)} rules. variant<TAB>standard[<TAB>flags]\n')
         for p in uniq:
@@ -179,10 +218,10 @@ def main():
 
     with open(os.path.join(os.path.dirname(a.out), 'usage_map_origin.tsv'), 'w',
               encoding='utf-8', newline='\n') as fh:
-        fh.write('# usage_map_origin.tsv — the [2] row each usage rule comes from; generated\n')
-        fh.write('variant\trow_id_1990s\n')
+        fh.write('# usage_map_origin.tsv — where each usage rule comes from ([2] row or web-list row); generated\n')
+        fh.write('variant\torigin\n')
         for p in uniq:
-            fh.write(f"{p['wrong']}\t{p['row_id']}\n")
+            fh.write(f"{p['wrong']}\t{p['origin']}\n")
 
     write_xlsx(a.xlsx, pairs)
     c = collections.Counter((p['decision'], p['reason']) for p in pairs)
@@ -196,7 +235,7 @@ def write_xlsx(path, pairs):
     wb = openpyxl.Workbook()
     ws = wb.active
     ws.title = 'usage pairs'
-    cols = [('row_id_1990s', 'row_id', 14), ('wrong form', 'wrong', 22), ('correct form [2]', 'right1990', 22),
+    cols = [('origin', 'origin', 16), ('wrong form', 'wrong', 22), ('correct form [2]', 'right1990', 22),
             ('after era/loan passes', 'right_2009', 22), ('decision', 'decision', 10), ('reason', 'reason', 15),
             ('detail', 'detail', 26), ('flags', 'flags', 8), ('target attested in', 'evidence', 16),
             ('scan', 'evidence_scan', 15), ('verified', 'evidence_verified', 9), ('your earlier note', 'note', 34),

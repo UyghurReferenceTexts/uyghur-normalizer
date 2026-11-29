@@ -53,7 +53,7 @@ def main():
     if os.path.exists(ORIGIN):
         with open(ORIGIN, encoding='utf-8') as fh:
             for r in csv.DictReader((l for l in fh if not l.startswith('#')), delimiter='\t'):
-                origin[('usage_map.tsv', r['variant'])] = '[2] ' + r['row_id_1990s']
+                origin[('usage_map.tsv', r['variant'])] = r.get('origin') or '[2] ' + r['row_id_1990s']
 
     # Passes 0-1 feed passes 2-3, so their evidence is the form that comes out.
     ortho = [build_pattern(load_map(os.path.join(ROOT, 'normalizer', m), m, quiet=True))

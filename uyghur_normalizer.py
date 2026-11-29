@@ -62,6 +62,17 @@ RULE FLAGS (optional third TSV column)
              class must NOT raise (تېررىتورىيە + سى -> تېررىتورىيەسى) and it
              dominates any 2009-imla map. Set it per rule where it applies.
 
+    poss     the replacement is a possessive compound that already ends in the
+             3rd-person possessive, while the variant is a bare noun:
+             دۈيجاڭ <TAB> ئەترەت باشلىقى <TAB> poss
+             A possessive on the variant is absorbed (دۈيجاڭى -> ئەترەت
+             باشلىقى, not ...باشلىقىسى); case endings follow the possessive
+             (دۈيجاڭىغا, دۈيجاڭغا -> ئەترەت باشلىقىغا). Plural, -لىق, -چى and
+             -سىز would have to go inside the compound (ئەترەت باشلىقلىرى),
+             which the tool cannot derive safely, so it declines and reports.
+             Give such forms their own rule (دۈيجاڭلار <TAB> ئەترەت باشلىقلىرى
+             <TAB> poss).
+
 Unknown flags are reported at load time and ignored.
 
 SCAN FIRST, APPLY SECOND
@@ -89,7 +100,7 @@ import sys
 import unicodedata
 from collections import Counter, OrderedDict
 
-__version__ = '3.0.0'
+__version__ = '4.0.0'
 
 # ---------------------------------------------------------------------------
 # Character classes
@@ -346,6 +357,36 @@ def rewrite_suffix(replacement, sfx, flags=frozenset()):
     return raised, ''.join(out)
 
 
+# Suffixes that may follow a 3rd-person possessive without touching the stem.
+_AFTER_POSS = {'GEN', 'ACC', 'DAT', 'LOC', 'ABL', 'LOC.REL', 'SIM', 'ALSO', 'EQU'}
+
+
+def _first_morpheme(sfx):
+    for surface, name, _sel in _SFX_TABLE:
+        if sfx.startswith(surface):
+            return surface, name
+    return None, None
+
+
+def rewrite_after_poss(replacement, sfx):
+    """Suffix handling for `poss` rules. Returns (stem, suffix) or None.
+
+    The replacement already carries the 3rd-person possessive, so a possessive
+    on the variant is dropped and only case endings (which attach to a
+    possessive regularly) are re-derived. Anything that would have to go
+    inside the compound is declined.
+    """
+    surface, name = _first_morpheme(sfx)
+    if name == 'POSS3':
+        sfx = sfx[len(surface):]
+    if not sfx:
+        return replacement, ''
+    surface, name = _first_morpheme(sfx)
+    if name not in _AFTER_POSS:
+        return None
+    return rewrite_suffix(replacement, sfx)
+
+
 def concat_is_safe(lhs, rhs):
     """True when replacement+suffix cannot change any allomorph choice."""
     return (harmony(lhs) == harmony(rhs)
@@ -357,7 +398,7 @@ def concat_is_safe(lhs, rhs):
 # Map loading
 # ---------------------------------------------------------------------------
 
-KNOWN_FLAGS = {'nosfx', 'raise'}
+KNOWN_FLAGS = {'nosfx', 'raise', 'poss'}
 
 
 def load_map(path, label, quiet=False):
@@ -469,6 +510,16 @@ def apply_pass(text, pat, lookup, rep):
         if 'nosfx' in flags:
             rep.skips[(lhs, rhs, label, sfx, 'nosfx: replacement already inflected')] += 1
             return whole
+
+        if 'poss' in flags:
+            got = rewrite_after_poss(rhs, sfx)
+            if got is None:
+                rep.skips[(lhs, rhs, label, sfx, 'poss: suffix would go inside the compound')] += 1
+                return whole
+            stem, new_sfx = got
+            rep.hits[(lhs, rhs, label, 'rewrite')] += 1
+            rep.changes.append((label, whole, stem + new_sfx, 'rewrite'))
+            return stem + new_sfx
 
         if concat_is_safe(lhs, rhs) and not needs_raising(rhs, sfx, flags):
             rep.hits[(lhs, rhs, label, 'concat')] += 1

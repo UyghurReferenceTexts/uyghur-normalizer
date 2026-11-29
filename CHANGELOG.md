@@ -15,6 +15,73 @@ section of the README for the four reference works and their short numbers.
 
 \---
 
+## \[4.0.0] — 2026-11-29
+
+MAJOR because existing rules now give different output: one calque target
+changed, 17 calque rules gained the new `poss` flag, and four usage rules now
+leave suffixed forms alone (see Changed).
+
+All 37,455 rows of the 2009 word list [4] are now verified against the scans,
+so the lexicon test checks all of [4] strictly.
+
+### Added
+
+- Rule flag **`poss`**: the replacement is a possessive compound that already
+  ends in the 3rd-person possessive (`دۈيجاڭ`‎ → `ئەترەت باشلىقى`‎).
+  A possessive on the variant is absorbed and case endings follow it
+  (`دۈيجاڭى`‎ → `ئەترەت باشلىقى`‎, `دۈيجاڭغا`‎ → `ئەترەت باشلىقىغا`‎);
+  a plural or derivational suffix, which would have to go inside the compound,
+  is declined and reported. Previously `جۈنجاڭى`‎ gave
+  `كورپۇس كوماندىرىسى`‎ and `دۈيجاڭلار`‎ `ئەترەت باشلىقىلار`‎.
+- `normalizer/calque_map.tsv` — 29 rules (107 to 136), from the audited 2009
+  word list [4] and from [1] and [2], each with its evidence row in a comment.
+  Ranks (`داجياڭ`‎ → `چوڭ گېنېرال`‎, `شاۋشياۋ`‎ → `مايور`‎,
+  `يۈەنشۇەي`‎ → `مارشال`‎, `دۈيجاڭ`‎ → `ئەترەت باشلىقى`‎), food and
+  household (`دادۇر`‎ → `سويا پۇرچاق`‎, `سولياۋ`‎ → `پىلاستىكا`‎,
+  `گۇەنسەي`‎ → `تاۋۇت`‎), trades (`سەيپۇڭ`‎ → `ماشىنىچى`‎,
+  `سەنپەن`‎ → `چوت`‎) and `خۇيزۇ`‎ → `تۇڭگان`‎. Spelling variants
+  found in the dictionaries are covered side by side (`كەيگۇەن`‎ /
+  `كەيگۈەن`‎, `دايۇەنشۇەي`‎ / `دايۈەنشۇەي`‎, `سىلىڭيۇەن`‎ /
+  `سىلىڭيۈەن`‎). Derived forms that the suffix engine would garble get
+  their own rule (`سەيپۇڭچىلىق`‎ → `ماشىنىچىلىق`‎, not
+  `ماشىنىچىچىلىق`‎; `دادۇر-پۇرچاق`‎ → `سويا پۇرچاق`‎).
+- `normalizer/usage_map.tsv` — 179 rules (545 to 724).
+  - A second source: a list of common misspellings circulated online as
+    images, each written "(X ئەمەس) Y", transcribed and checked by hand
+    (`tools/usage_web_pairs.tsv`, 198 pairs). 181 pass the same filters as the
+    [2] pairs (`جەميەت`‎ → `جەمئىيەت`‎, `رايۇن`‎ → `رايون`‎,
+    `بولىدو`‎ → `بولىدۇ`‎). The list gives many inflected forms, so a
+    target counts as attested when its stem is a headword of [4] or [1]. Left
+    out: 6 whose wrong form is a real word (`ئازغىنا`‎, `چىراق`‎), 5 the
+    imla maps already fix, 1 too short, and 5 held with no attestation.
+  - Two [2] pairs, `ئۆيچىلىك`‎ and `دۆمبەل`‎: the audit corrected the
+    headwords that had kept them out.
+  - `normalizer/usage_map_origin.tsv` now names the source of each rule
+    (`[2] D90-…`‎ or `web web-NNN`‎).
+
+### Changed
+
+- `normalizer/calque_map.tsv`: `جىيەندۈي`‎ → `دېڭىز فىلوتى`‎ changed to
+  → `ئېسكادرا`‎, per [4] D_33822 (`ئېسكادرا = جيەندۈي`‎); the spelling
+  printed in [4], `جيەندۈي`‎, is added alongside. **This changes output.**
+- `normalizer/calque_map.tsv`: 17 rules whose replacement is a possessive
+  compound now carry `poss` (`گوۋۇيۈەن`‎, `گۇڭئەنجۈ`‎, `پەيچۇسو`‎,
+  `تۇەنجاڭ`‎, `جۈنجاڭ`‎, `سىلىڭبۇ`‎, `دۇفۇ`‎, `مەنچىڭ`‎ and
+  others). **This changes output** for suffixed forms.
+- `normalizer/usage_map.tsv`: `سېلىنچى`‎, `قۇرئى`‎, `كاسكى`‎ and
+  `سەكە`‎ now carry `nosfx`. The first three are the correct forms raised
+  before a suffix (`لىم سېلىنچىسى`‎ is right); `سەكە`‎ began a real
+  word (`سەكەنتىر`‎). Both were caught by the lexicon test once [4] was
+  fully verified. `tools/build_usage_map.py` now sets `nosfx` for the raised
+  case automatically, and also when the wrong form begins a word inside a
+  multi-word headword (`چۇكا`‎ in `چاكار-چۇكار`‎).
+- `tests/data/lexicon_snapshot.tsv.gz` rebuilt: 91,741 verified forms
+  (was 49,614). `normalizer/provenance.tsv` regenerated.
+- `tests/test_suffix.py`: cases for `poss`. README: the flag is documented
+  under Rule flags.
+- CI: tested on Python 3.10 and 3.12; Python 3.9 (end of life October 2025)
+  is no longer tested, and the README now says 3.10+.
+
 ## \[3.0.0] — 2026-10-23
 
 MAJOR because rule targets changed (see Fixed): text those rules rewrote under

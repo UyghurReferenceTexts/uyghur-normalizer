@@ -1,6 +1,6 @@
 # uyghur-normalizer
 
-Release 3.0.0 (2026-10-23).
+Release 4.0.0 (2026-11-29).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22000836.svg)](https://doi.org/10.5281/zenodo.22000836)
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/UyghurReferenceTexts/uyghur-normalizer/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/UyghurReferenceTexts/uyghur-normalizer)
@@ -11,7 +11,7 @@ Release 3.0.0 (2026-10-23).
 Normalizes Uyghur (ئۇيغۇر) text to the 2009 orthographic standard,
 and replaces terminology calqued from Chinese with Uyghur equivalents.
 
-No dependencies and no network. Python 3.9+.
+No dependencies and no network. Python 3.10+.
 
 ```bash
 python uyghur_normalizer.py --in text.txt            # scan: report only
@@ -135,6 +135,23 @@ Raising *between* suffixes (`تىبەت + تا + مۇ → تىبەتتىمۇ`) i
 not affected by the flag: only the locative and dative end in `ا/ە`, and only
 `مۇ` can follow them, so that case is narrow and well attested.
 
+**`poss`** — the replacement is a possessive compound that already ends in the
+3rd-person possessive, while the variant is a bare noun:
+
+```
+دۈيجاڭ	ئەترەت باشلىقى	poss
+```
+
+A possessive on the variant is absorbed (`دۈيجاڭى`‎ → `ئەترەت باشلىقى`‎, not
+`…باشلىقىسى`‎), and case endings follow the possessive (`دۈيجاڭغا`‎ →
+`ئەترەت باشلىقىغا`‎). A plural, `‑لىق`‎, `‑چى`‎ or `‑سىز`‎ would have to go
+*inside* the compound (`ئەترەت باشلىقلىرى`‎), which the tool cannot derive
+safely, so it declines and reports. Give such forms a rule of their own:
+
+```
+دۈيجاڭلار	ئەترەت باشلىقلىرى	poss
+```
+
 ---
 
 ## Pass 0: common misuses
@@ -146,6 +163,10 @@ marks the correct form with توغرىسى, e.g. `ئاپارات`‎ → `ئاپ
 ```bash
 python uyghur_normalizer.py --in text.txt --usage --apply
 ```
+
+A second, smaller source is a list of common misspellings circulated online,
+each written "(X ئەمەس) Y" (`tools/usage_web_pairs.tsv`), transcribed and
+checked by hand against the images.
 
 It is off by default because it corrects word choice rather than spelling, and
 would also "correct" a regional or literary form used on purpose.

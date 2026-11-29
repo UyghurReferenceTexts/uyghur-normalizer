@@ -105,3 +105,32 @@ class TestHarmony(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)
+
+
+class TestPossFlag(unittest.TestCase):
+    """`poss`: the replacement already ends in the 3rd-person possessive."""
+
+    CASES = [
+        ('دۈيجاڭ', ''),                         # bare
+        ('دۈيجاڭى', 'ئەترەت باشلىقى'),           # possessive absorbed
+        ('دۈيجاڭغا', 'ئەترەت باشلىقىغا'),
+        ('دۈيجاڭىغا', 'ئەترەت باشلىقىغا'),
+        ('دۈيجاڭىنىڭ', 'ئەترەت باشلىقىنىڭ'),
+        ('دۈيجاڭدا', 'ئەترەت باشلىقىدا'),
+        ('دۈيجاڭلار', None),                      # plural goes inside: decline
+        ('دۈيجاڭلىق', None),
+    ]
+
+    def test_poss(self):
+        from uyghur_normalizer import build_pattern, process_text, Report
+        rule = ('دۈيجاڭ', 'ئەترەت باشلىقى', 'calque', {'poss'})
+        passes = [build_pattern([rule])]
+        for text, want in self.CASES:
+            with self.subTest(text=text):
+                got = process_text(text, passes, Report())
+                if want is None:
+                    self.assertEqual(got, text)
+                elif want == '':
+                    self.assertEqual(got, 'ئەترەت باشلىقى')
+                else:
+                    self.assertEqual(got, want)

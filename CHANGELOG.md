@@ -79,6 +79,8 @@ so the lexicon test checks all of [4] strictly.
   (was 49,614). `normalizer/provenance.tsv` regenerated.
 - `tests/test_suffix.py`: cases for `poss`. README: the flag is documented
   under Rule flags.
+- CI: tested on Python 3.10 and 3.12; Python 3.9 (end of life October 2025)
+  is no longer tested, and the README now says 3.10+.
 
 ## \[3.0.0] — 2026-10-23
 

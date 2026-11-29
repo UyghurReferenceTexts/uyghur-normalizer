@@ -11,7 +11,7 @@ Release 4.0.0 (2026-11-29).
 Normalizes Uyghur (ئۇيغۇر) text to the 2009 orthographic standard,
 and replaces terminology calqued from Chinese with Uyghur equivalents.
 
-No dependencies and no network. Python 3.9+.
+No dependencies and no network. Python 3.10+.
 
 ```bash
 python uyghur_normalizer.py --in text.txt            # scan: report only

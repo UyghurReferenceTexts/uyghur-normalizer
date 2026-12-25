@@ -128,7 +128,7 @@ the possessive is applied a second time.
 Raising is **off by default**, which is a deliberate and slightly surprising
 choice. The rule is real and productive, but the exceptions are not marginal:
 the `ـىيە` class does not raise, and in a 2009-imla map it dominates. In the era
-map shipped here, nearly all of the 897 `ە`-final replacements are in classes
+map shipped here, nearly all of the 898 `ە`-final replacements are in classes
 that must not raise. Turning raising on globally would mean:
 
 ```

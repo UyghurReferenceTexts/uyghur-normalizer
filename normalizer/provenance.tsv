@@ -886,6 +886,7 @@ calque_map.tsv	دۈيشياڭ	ئوبيېكت			exact	ئوبيېكت	2009	D_31137
 calque_map.tsv	زاڭزۇ	تىبەت			exact	تىبەت	2009	D_10488	228_col3.png	yes	
 calque_map.tsv	شىزاڭ زاڭزۇ	تىبەت			exact	تىبەت	2009	D_10488	228_col3.png	yes	
 calque_map.tsv	سەيدۇ	قىڭغىراق			stem	قىڭغىر	2009	D_23380	515_col2.png	yes	
+calque_map.tsv	ئاۋمېن	ماكاۋ			none						
 era_map.tsv	ئېكىسپېدىتسىيىچىلىرى	ئېكىسپېدىتسىيەچىلىرى			none						
 era_map.tsv	ئىسرائىلىيىلىكلەرنىڭ	ئىسرائىلىيەلىكلەرنىڭ			none						
 era_map.tsv	دېموكراتىيىلىشىشىنى	دېموكراتىيەلىشىشىنى			stem	دېموكراتىيەلىشىش	2009	D_15361	332_col1.png	yes	
@@ -2478,6 +2479,7 @@ era_map.tsv	كاتېلىيى	كاتېلىيە			exact	كاتېلىيە	2009	D_23
 era_map.tsv	كاتېگورىيى	كاتېگورىيە			exact	كاتېگورىيە	2009	D_23644	521_col3.png	yes	
 era_map.tsv	كاخېكسىيى	كاخېكسىيە			exact	كاخېكسىيە	2011	D02-02974	820_2L.png	yes	
 era_map.tsv	كارتوگرافىيى	كارتوگرافىيە			exact	كارتوگرافىيە	2009	D_23716	523_col1.png	yes	
+era_map.tsv	كاسسىئوپىيى	كاسسىئوپىيە			none						
 era_map.tsv	كالورىمېتىرىيى	كالورىمېتىرىيە			exact	كالورىمېتىرىيە	2009	D_23921	527_col2.png	yes	
 era_map.tsv	كالورىيى	كالورىيە			exact	كالورىيە	2009	D_23922	527_col2.png	yes	
 era_map.tsv	كالىفورنىيى	كالىفورنىيە			exact	كالىفورنىيە	2009	D_23940	527_col3.png	yes	
@@ -3734,6 +3736,11 @@ imla_loan_map.tsv	مېترلار	مېتىرلار			stem	مېتىرلا	2009	D_2
 imla_loan_map.tsv	مېترلەر	مېتىرلەر			stem	مېتىر	2009	D_29060	642_col2.png	yes	
 imla_loan_map.tsv	مېترلى	مېتىرلى			stem	مېتىر	2009	D_29060	642_col2.png	yes	
 imla_loan_map.tsv	مېترمۇ	مېتىرمۇ			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مىللىمېتر	مىللىمېتىر			exact	مىللىمېتىر	2009	D_29389	649_col3.png	yes	
+imla_loan_map.tsv	مىللىلىتر	مىللىلىتىر			exact	مىللىلىتىر	2009	D_29388	649_col3.png	yes	
+imla_loan_map.tsv	كاسسىئوپىيە	كاسسىيوپىيە			none						
+imla_loan_map.tsv	خامېلىئون	خامېلېئون			exact	خامېلېئون	2009	D_13713	296_col3.png	yes	
+imla_loan_map.tsv	ھەيكەلتاراش	ھەيكەلتىراش			exact	ھەيكەلتىراش	2009	D_30704	681_col3.png	yes	
 imla_loan_map.tsv	لائۇس	لائوس			exact	لائوس	2011	APP-033-country		yes	
 imla_loan_map.tsv	خايتى	ھايتى			exact	ھايتى	2011	APP-194-country		yes	
 imla_loan_map.tsv	گۋاتېمالا	گىۋاتېمالا			exact	گىۋاتېمالا	2011	APP-213-country		yes	

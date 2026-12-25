@@ -5,7 +5,7 @@
 # The dictionary outranks the rule prose. The example word-lists
 # inside the qaidisi carry transcription noise and were NOT used.
 # SEPARATE FROM era_map.tsv. ORDER: calque -> era -> imla_loan.
-# 1098 rules (769 + 95 on 2026-08-17 + 9 on 2026-08-18 - 2 on 2026-08-19 - 5 + 1 on 2026-10-17 + 231 on 2026-12-25) | classes: {'B': 195, 'A3': 162, 'A': 193, 'F': 71, 'W': 18, 'A4': 82, 'A?': 26, 'A2': 17, 'SEED': 9}
+# 1103 rules (769 + 95 on 2026-08-17 + 9 on 2026-08-18 - 2 on 2026-08-19 - 5 + 1 on 2026-10-17 + 236 on 2026-12-25) | classes: {'B': 195, 'A3': 162, 'A': 193, 'F': 71, 'W': 18, 'A4': 82, 'A?': 26, 'A2': 17, 'SEED': 9}
 # variant<TAB>standard[<TAB>flags]
 #
 # 2026-10-17 corrections — checked against the audited headword lists
@@ -1134,6 +1134,13 @@
 مېترلەر	مېتىرلەر
 مېترلى	مېتىرلى
 مېترمۇ	مېتىرمۇ
+# Units: [4] D_29388 and the unit tables of [1], p. 1440.
+مىللىمېتر	مىللىمېتىر
+مىللىلىتر	مىللىلىتىر
+# كاسسىيوپىيە: appendix of [1]; خامېلېئون: [4] D_13713; ھەيكەلتىراش: [4] D_30704
+كاسسىئوپىيە	كاسسىيوپىيە
+خامېلىئون	خامېلېئون
+ھەيكەلتاراش	ھەيكەلتىراش
 # ---- 2026-12-25: 27 country, capital and currency names, [3] -> appendix of [1] ----
 لائۇس	لائوس
 خايتى	ھايتى

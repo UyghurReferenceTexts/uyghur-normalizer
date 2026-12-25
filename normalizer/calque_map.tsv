@@ -9,7 +9,7 @@
 # are tried longest first, so only stems are listed. Inflected forms are needed
 # only where the suffix cannot be derived.
 #
-# 151 rules. Sources: hand-seeded (incl. the web), mined from prc-laws-bilingual
+# 152 rules. Sources: hand-seeded (incl. the web), mined from prc-laws-bilingual
 # and prc-primary-documents, and taken from the dictionaries, with the evidence
 # row in a comment above the rule:
 # [4] imla 2009 (=), [1] izahliq 2011 (←), [2] izahliq 1990s (←), or the
@@ -330,3 +330,5 @@
 شىزاڭ زاڭزۇ	تىبەت
 # [4] D_17639; [1] D01-18679; [2] D90-3-05002; target: reviewer (in common use, not in the dictionaries)
 سەيدۇ	قىڭغىراق
+# Macao, 澳门; as شياڭگاڭ -> خوڭكوڭ; reviewer, 2026-12-25
+ئاۋمېن	ماكاۋ

@@ -9,7 +9,7 @@
 # are tried longest first, so only stems are listed. Inflected forms are needed
 # only where the suffix cannot be derived.
 #
-# 152 rules. Sources: hand-seeded (incl. the web), mined from prc-laws-bilingual
+# 151 rules. Sources: hand-seeded (incl. the web), mined from prc-laws-bilingual
 # and prc-primary-documents, and taken from the dictionaries, with the evidence
 # row in a comment above the rule:
 # [4] imla 2009 (=), [1] izahliq 2011 (←), [2] izahliq 1990s (←), or the
@@ -264,12 +264,8 @@
 خاڭگا	تەرخەمەك
 # [4] D_13868; [1] D01-14526; target: reviewer, from a Chinese–Uyghur biochemistry dictionary
 خەيدەي	لامىنارىيە
-# [1] D01-15119; [2] D90-3-00084: "دادۇر ۋە پۇرچاق", two crops (target changed 2026-12-25)
-دادۇر-پۇرچاق	سويا پۇرچاق ۋە پۇرچاق
-# as above, spaced hyphen
-دادۇر - پۇرچاق	سويا پۇرچاق ۋە پۇرچاق
-# [4] D_14307; target [4] D_17933
-دادۇر	سويا پۇرچاق
+# [4] D_14307; target [4] D_17933, سويا alone: reviewer, 2026-12-25
+دادۇر	سويا
 # [4] D_14440 (داڭگۇي = كىرەش); [1] D01-15255
 داڭگۇي	كىرەش
 # [4] D_17898; [1] D01-18932; the post-2009 spelling of سۇلياۋ
@@ -332,3 +328,5 @@
 زاڭزۇ	تىبەت
 # the two rules together would give تىبەت تىبەت
 شىزاڭ زاڭزۇ	تىبەت
+# [4] D_17639; [1] D01-18679; [2] D90-3-05002; target: reviewer (in common use, not in the dictionaries)
+سەيدۇ	قىڭغىراق

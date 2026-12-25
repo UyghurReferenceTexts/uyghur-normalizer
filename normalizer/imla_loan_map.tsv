@@ -5,7 +5,7 @@
 # The dictionary outranks the rule prose. The example word-lists
 # inside the qaidisi carry transcription noise and were NOT used.
 # SEPARATE FROM era_map.tsv. ORDER: calque -> era -> imla_loan.
-# 1080 rules (769 + 95 on 2026-08-17 + 9 on 2026-08-18 - 2 on 2026-08-19 - 5 + 1 on 2026-10-17 + 213 on 2026-12-25) | classes: {'B': 195, 'A3': 162, 'A': 193, 'F': 71, 'W': 18, 'A4': 82, 'A?': 26, 'A2': 17, 'SEED': 9}
+# 1098 rules (769 + 95 on 2026-08-17 + 9 on 2026-08-18 - 2 on 2026-08-19 - 5 + 1 on 2026-10-17 + 231 on 2026-12-25) | classes: {'B': 195, 'A3': 162, 'A': 193, 'F': 71, 'W': 18, 'A4': 82, 'A?': 26, 'A2': 17, 'SEED': 9}
 # variant<TAB>standard[<TAB>flags]
 #
 # 2026-10-17 corrections — checked against the audited headword lists
@@ -922,7 +922,9 @@
 پىسىخولوگىيە	پىسخولوگىيە
 # ---- 2026-12-25: 186 loanwords from the 1990s izahliq lughet [2] ----
 # Old spellings found with tools/find_loan_candidates.py, each checked by hand;
-# targets attested in [4], or in [1] where [4] lacks the word. Mostly the ى that
+# targets attested in [4], or in [1] where [4] lacks the word. For رېفراكتورمېتر,
+# گېگساخلوران and گېلسېميۇم the reviewer chose the form of [1]; [4] prints
+# رېفراكتومېتىر, گېكساخىلوران and گېلىسېميوم. Mostly the ى that
 # the 2009 word list writes inside the word (مېتر -> مېتىر).
 ئاستروبىئولوگىيە	ئاستروبىيولوگىيە
 ئامپېرمېتر	ئامپېرمېتىر
@@ -1075,7 +1077,7 @@
 توپچاق	توپىچاق
 دەستگاھلىق	دەستىگاھلىق
 روشدى	روشىدى
-رېفراكتورمېتر	رېفراكتومېتىر
+رېفراكتورمېتر	رېفراكتورمېتىر
 سارسىلماق	سارسىلىماق
 سالۋارتماق	سالۋارىتماق
 سەيد	سەيىد	nosfx
@@ -1101,8 +1103,8 @@
 كلاۋىئاتور	كىلاۋىياتور
 كلىنومېتر	كىلىنومېتىر
 گرابىن	گىرابىن
-گېگساخلوران	گېكساخىلوران
-گېلسېميۇم	گېلىسېميوم
+گېگساخلوران	گېگساخىلوران
+گېلسېميۇم	گېلىسېميۇم
 گېئوپوتېنسىئالمېتر	گېئوپوتېنسىيالمېتىر
 مىكروكرىستال	مىكروكىرىستال
 مىكروئېلېكترونىكا	مىكروئېلېكتىرونىكا
@@ -1110,6 +1112,28 @@
 ئېلېكتروكاردىئوگرافىيە	ئېلېكتىروكاردىيوگرافىيە
 ئېلېكتروئوگول	ئېلېكتىروئوگول
 ئىتترىي	ئىتتىرىي
+# The bare unit. [2] writes مېتر only in running text (its headword is already
+# مېتىر); [4] D_29060 and [1] D02-08892 print مېتىر, as do the spelling rules.
+# The inflected forms are listed, because مېتر also begins مېترو, مېتروپولىيە
+# and مېترونوم, which [4] and [1] write without the ى.
+مېتر	مېتىر	nosfx
+مېترى	مېتىرى	nosfx
+مېترغا	مېتىرغا
+مېترغىچە	مېتىرغىچە
+مېترگە	مېتىرگە
+مېتردا	مېتىردا
+مېتردىكى	مېتىردىكى
+مېتردىن	مېتىردىن
+مېتردەك	مېتىردەك
+مېترنىڭ	مېتىرنىڭ
+مېترنى	مېتىرنى
+مېترچە	مېتىرچە
+مېترلىق	مېتىرلىق
+مېترلا	مېتىرلا
+مېترلار	مېتىرلار
+مېترلەر	مېتىرلەر
+مېترلى	مېتىرلى
+مېترمۇ	مېتىرمۇ
 # ---- 2026-12-25: 27 country, capital and currency names, [3] -> appendix of [1] ----
 لائۇس	لائوس
 خايتى	ھايتى

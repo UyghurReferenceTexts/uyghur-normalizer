@@ -856,9 +856,7 @@ calque_map.tsv	دۈيجاڭ	ئەترەت باشلىقى	poss		stem	ئەترەت	
 calque_map.tsv	دادۈيجاڭ	چوڭ ئەترەت باشلىقى	poss		stem	چوڭ ئەترەت	2009	D_12644	274_col3.png	yes	
 calque_map.tsv	خاڭگا	تەرخەمەك			exact	تەرخەمەك	2009	D_08390	182_col1.png	yes	
 calque_map.tsv	خەيدەي	لامىنارىيە			none						
-calque_map.tsv	دادۇر-پۇرچاق	سويا پۇرچاق ۋە پۇرچاق			none						
-calque_map.tsv	دادۇر - پۇرچاق	سويا پۇرچاق ۋە پۇرچاق			none						
-calque_map.tsv	دادۇر	سويا پۇرچاق			exact	سويا پۇرچاق	2009	D_17933	386_col1.png	yes	
+calque_map.tsv	دادۇر	سويا			exact	سويا	2009	D_17933	386_col1.png	yes	
 calque_map.tsv	داڭگۇي	كىرەش			exact	كىرەش	2009	D_14440	311_col3.png	yes	
 calque_map.tsv	سولياۋ	پىلاستىكا			exact	پىلاستىكا	2009	D_07223	155_col2.png	yes	
 calque_map.tsv	گۇەنسەي	تاۋۇت			exact	تاۋۇت	2009	D_08143	176_col1.png	yes	
@@ -887,6 +885,7 @@ calque_map.tsv	دىبەن	نېگاتىپ			exact	نېگاتىپ	2009	D_30054	665
 calque_map.tsv	دۈيشياڭ	ئوبيېكت			exact	ئوبيېكت	2009	D_31137	690_col2.png	yes	
 calque_map.tsv	زاڭزۇ	تىبەت			exact	تىبەت	2009	D_10488	228_col3.png	yes	
 calque_map.tsv	شىزاڭ زاڭزۇ	تىبەت			exact	تىبەت	2009	D_10488	228_col3.png	yes	
+calque_map.tsv	سەيدۇ	قىڭغىراق			stem	قىڭغىر	2009	D_23380	515_col2.png	yes	
 era_map.tsv	ئېكىسپېدىتسىيىچىلىرى	ئېكىسپېدىتسىيەچىلىرى			none						
 era_map.tsv	ئىسرائىلىيىلىكلەرنىڭ	ئىسرائىلىيەلىكلەرنىڭ			none						
 era_map.tsv	دېموكراتىيىلىشىشىنى	دېموكراتىيەلىشىشىنى			stem	دېموكراتىيەلىشىش	2009	D_15361	332_col1.png	yes	
@@ -3682,7 +3681,7 @@ imla_loan_map.tsv	تەھلىلگرامما	تەھلىلگىرامما			exact	ت
 imla_loan_map.tsv	توپچاق	توپىچاق			exact	توپىچاق	2011	D01-09245	292_2L.png	yes	
 imla_loan_map.tsv	دەستگاھلىق	دەستىگاھلىق			exact	دەستىگاھلىق	2011	D01-15556	499_2L.png	yes	
 imla_loan_map.tsv	روشدى	روشىدى			exact	روشىدى	2011	D01-16931	547_2L.png	yes	
-imla_loan_map.tsv	رېفراكتورمېتر	رېفراكتومېتىر			exact	رېفراكتومېتىر	2009	D_16093	346_col3.png	yes	
+imla_loan_map.tsv	رېفراكتورمېتر	رېفراكتورمېتىر			exact	رېفراكتورمېتىر	2011	D01-17081	552_2L.png	yes	
 imla_loan_map.tsv	سارسىلماق	سارسىلىماق			exact	سارسىلىماق	2011	D01-17866	581_2L.png	yes	
 imla_loan_map.tsv	سالۋارتماق	سالۋارىتماق			exact	سالۋارىتماق	2011	D01-18083	589_2L.png	yes	
 imla_loan_map.tsv	سەيد	سەيىد	nosfx		exact	سەيىد	2011	D01-18703	610_1R.png	yes	
@@ -3708,8 +3707,8 @@ imla_loan_map.tsv	كسېنوتىم	كىسېنوتىم			exact	كىسېنوتىم
 imla_loan_map.tsv	كلاۋىئاتور	كىلاۋىياتور			exact	كىلاۋىياتور	2011	D02-05169	896_2L.png	yes	
 imla_loan_map.tsv	كلىنومېتر	كىلىنومېتىر			exact	كىلىنومېتىر	2011	D02-05200	897_2L.png	yes	
 imla_loan_map.tsv	گرابىن	گىرابىن			exact	گىرابىن	2011	D02-05996	922_2L.png	yes	
-imla_loan_map.tsv	گېگساخلوران	گېكساخىلوران			exact	گېكساخىلوران	2009	D_26519	587_col2.png	yes	
-imla_loan_map.tsv	گېلسېميۇم	گېلىسېميوم			exact	گېلىسېميوم	2009	D_26525	587_col2.png	yes	
+imla_loan_map.tsv	گېگساخلوران	گېگساخىلوران			exact	گېگساخىلوران	2011	D02-05903	919_1R.png	yes	
+imla_loan_map.tsv	گېلسېميۇم	گېلىسېميۇم			exact	گېلىسېميۇم	2011	D02-05913	919_2L.png	yes	
 imla_loan_map.tsv	گېئوپوتېنسىئالمېتر	گېئوپوتېنسىيالمېتىر			exact	گېئوپوتېنسىيالمېتىر	2011	D02-05929	920_2L.png	yes	
 imla_loan_map.tsv	مىكروكرىستال	مىكروكىرىستال			exact	مىكروكىرىستال	2011	D02-09224	1033_1R.png	yes	
 imla_loan_map.tsv	مىكروئېلېكترونىكا	مىكروئېلېكتىرونىكا			exact	مىكروئېلېكتىرونىكا	2011	D02-09235	1033_1R.png	yes	
@@ -3717,6 +3716,24 @@ imla_loan_map.tsv	ناتسىستزم	ناتسىستىزم			exact	ناتسىست
 imla_loan_map.tsv	ئېلېكتروكاردىئوگرافىيە	ئېلېكتىروكاردىيوگرافىيە			exact	ئېلېكتىروكاردىيوگرافىيە	2011	D02-14883	1242_2L.png	yes	
 imla_loan_map.tsv	ئېلېكتروئوگول	ئېلېكتىروئوگول			exact	ئېلېكتىروئوگول	2011	D02-14897	1243_1R.png	yes	
 imla_loan_map.tsv	ئىتترىي	ئىتتىرىي			exact	ئىتتىرىي	2011	D02-15127	1253_2L.png	yes	
+imla_loan_map.tsv	مېتر	مېتىر	nosfx		exact	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترى	مېتىرى	nosfx		stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترغا	مېتىرغا			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترغىچە	مېتىرغىچە			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترگە	مېتىرگە			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېتردا	مېتىردا			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېتردىكى	مېتىردىكى			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېتردىن	مېتىردىن			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېتردەك	مېتىردەك			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترنىڭ	مېتىرنىڭ			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترنى	مېتىرنى			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترچە	مېتىرچە			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترلىق	مېتىرلىق			exact	مېتىرلىق	2009	D_29065	642_col2.png	yes	
+imla_loan_map.tsv	مېترلا	مېتىرلا			exact	مېتىرلا	2009	D_29061	642_col2.png	yes	
+imla_loan_map.tsv	مېترلار	مېتىرلار			stem	مېتىرلا	2009	D_29061	642_col2.png	yes	
+imla_loan_map.tsv	مېترلەر	مېتىرلەر			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترلى	مېتىرلى			stem	مېتىر	2009	D_29060	642_col2.png	yes	
+imla_loan_map.tsv	مېترمۇ	مېتىرمۇ			stem	مېتىر	2009	D_29060	642_col2.png	yes	
 imla_loan_map.tsv	لائۇس	لائوس			exact	لائوس	2011	APP-033-country		yes	
 imla_loan_map.tsv	خايتى	ھايتى			exact	ھايتى	2011	APP-194-country		yes	
 imla_loan_map.tsv	گۋاتېمالا	گىۋاتېمالا			exact	گىۋاتېمالا	2011	APP-213-country		yes	

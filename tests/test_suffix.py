@@ -97,6 +97,12 @@ class TestHarmony(unittest.TestCase):
         for w in ('پىرېزىدېنت', 'مەكتەپ', 'يۆنىلىش'):
             self.assertEqual(harmony(w), 'front', w)
 
+    def test_loans_in_e_that_take_back_suffixes(self):
+        # ئۇنىۋېرسىتېتقا D01-15743, ئوبيېكتلار D02-08228, كومىتېتىغا D01-20896
+        for w in ('ئۇنىۋېرسىتېت', 'ئوبيېكت', 'قوماندان ئوفىتسېر', 'كومىتېتى'):
+            with self.subTest(word=w):
+                self.assertEqual(harmony(w), 'back')
+
     def test_undecidable_returns_none(self):
         """A word with only neutral ى has no readable class. The engine must
         say so rather than guess, so callers can decline."""

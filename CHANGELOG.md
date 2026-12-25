@@ -20,8 +20,11 @@ section of the README for the four reference works and their short numbers.
 MAJOR because existing rules now give different output: nine calque targets
 and eight loanword targets changed, and three era rules were withdrawn.
 
-Every headword of [4], [1] and [2] is now verified against the scans
-(uyghur-headword-lists v1.6.0). The maps were checked again on that basis.
+This is the first release built on fully verified headword lists: every entry of
+[4], [1] and [2] has been checked by hand against the scans
+([uyghur-headword-lists v1.6.0](https://github.com/UyghurReferenceTexts/uyghur-headword-lists)).
+The maps were checked again on that basis, and the lists are the gold standard
+for every later change.
 
 ### Added
 

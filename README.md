@@ -11,6 +11,15 @@ Release 5.0.0 (2026-12-25).
 Normalizes Uyghur (ئۇيغۇر) text to the 2009 orthographic standard,
 and replaces terminology calqued from Chinese with Uyghur equivalents.
 
+> **Now based on fully verified dictionaries.** Release 5.0.0 is the first
+> version built on headword lists in which every entry has been checked by hand
+> against the scanned page. The lists come from three printed Uyghur
+> dictionaries: the 2009 orthography dictionary, the 2011 explanatory
+> dictionary (2 volumes) and the 1990s explanatory dictionary (6 volumes),
+> 132,344 written forms in all. They are published as
+> [uyghur-headword-lists v1.6.0](https://github.com/UyghurReferenceTexts/uyghur-headword-lists),
+> and they are the gold standard for every future change to this tool.
+
 No dependencies and no network. Python 3.10+.
 
 ```bash
@@ -21,8 +30,8 @@ python uyghur_normalizer.py --in text.txt --apply    # write text_fixed.txt
 It never edits in place, and by default it writes nothing at all.
 
 **Companion dataset:** [uyghur-headword-lists](https://github.com/UyghurReferenceTexts/uyghur-headword-lists)
-([Hugging Face](https://huggingface.co/datasets/UyghurReferenceTexts/uyghur-headword-lists)), the audited headword lists of the dictionaries
-below. Every map in this repository is checked against them.
+([Hugging Face](https://huggingface.co/datasets/UyghurReferenceTexts/uyghur-headword-lists)), the hand-verified headword lists of the three
+dictionaries. Every map in this repository is checked against them.
 
 ---
 

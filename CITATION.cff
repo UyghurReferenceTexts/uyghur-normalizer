@@ -9,7 +9,14 @@ authors:
     website: "https://github.com/UyghurReferenceTexts"
 repository-code: "https://github.com/UyghurReferenceTexts/uyghur-normalizer"
 abstract: >-
-  A dependency-free normalizer for Uyghur text in the Uyghur (ئۇيغۇر) script. Applies
+  A dependency-free normalizer for Uyghur text in the Uyghur (ئۇيغۇر) script.
+  Release 5.0.0 is the first version built on fully verified headword lists:
+  every entry of three printed Uyghur dictionaries (the 2009 orthography
+  dictionary, the 2011 explanatory dictionary in 2 volumes and the 1990s
+  explanatory dictionary in 6 volumes), 132,344 written forms in all, has been
+  checked by hand against the scanned page. The lists are published as
+  uyghur-headword-lists v1.6.0 (doi:10.5281/zenodo.22747775) and are the gold
+  standard for every change to this tool. The normalizer applies
   three ordered passes: terminology calqued from Chinese, pre-2009 spellings,
   and loanword shape under the 2009 orthographic reform. An optional pass
   corrects common misuses of words, from the corrections marked in the
@@ -33,5 +40,5 @@ keywords:
 license: MIT
 license-url: "https://github.com/UyghurReferenceTexts/uyghur-normalizer/blob/main/LICENSE"
 doi: "10.5281/zenodo.22000836"
-version: 4.0.0
-date-released: "2026-11-29"
+version: 5.0.0
+date-released: "2026-12-25"

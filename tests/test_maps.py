@@ -161,6 +161,16 @@ class TestPipeline(unittest.TestCase):
         twice = self.run_passes(once)
         self.assertEqual(once, twice, 'pipeline is not idempotent')
 
+    def test_every_rule_is_idempotent_on_its_own(self):
+        """As above, for every rule of every map, bare and with a suffix. The
+        sample above is one long text and only covers the first 200 rules."""
+        for m in MAPS:
+            for lhs, _rhs, _lb, _f in rules(m):
+                for sfx in ('', 'لار', 'دا'):
+                    once = self.run_passes(lhs + sfx)
+                    with self.subTest(map=m, rule=lhs, suffix=sfx):
+                        self.assertEqual(once, self.run_passes(once))
+
     def test_every_rule_fires_on_its_own_left_hand_side(self):
         """A rule that cannot match its own LHS is dead — usually a boundary
         or encoding problem rather than a linguistic one."""

@@ -100,7 +100,7 @@ import sys
 import unicodedata
 from collections import Counter, OrderedDict
 
-__version__ = '4.0.0'
+__version__ = '5.0.0'
 
 # ---------------------------------------------------------------------------
 # Character classes
@@ -139,6 +139,12 @@ VOWELS = BACK_VOWELS | FRONT_VOWELS | NEUTRAL_VOWELS
 ROUNDED = set('وۇۆۈ')
 VOICELESS = set('پتكقچسشخفھ')
 
+# Loanwords whose last vowel is ې but which take back suffixes in the
+# dictionaries: ئۇنىۋېرسىتېتقا (D01-15743), ئوبيېكتلار (D02-08228),
+# ئوفىتسېرغا (D02-01487), كومىتېتىغا (D01-20896). They matter as calque
+# targets, where the suffix has to be derived again.
+BACK_LOANS = ('ئۇنىۋېرسىتېت', 'ئوبيېكت', 'ئوفىتسېر', 'كومىتېت')
+
 # Arabic presentation forms. These get folded to their base letters on load so
 # that a stray ﭙ or ﻻ in scanned/OCR'd input does not defeat the matcher.
 PRESENTATION_RE = re.compile(r'[\uFB50-\uFDFF\uFE70-\uFEFF]')
@@ -160,7 +166,10 @@ def harmony(word):
 
     None means the word carries only ى (or no vowel at all) and its class
     cannot be read off the spelling. Callers must treat None as 'unknown'.
+    BACK_LOANS are the listed exceptions.
     """
+    if word.split(' ')[-1].startswith(BACK_LOANS):
+        return 'back'
     for ch in reversed(word):
         if ch in BACK_VOWELS:
             return 'back'

@@ -1,0 +1,671 @@
+# country_names_2011.tsv — appendix of [1]: countries and regions, capitals, currencies; checked by hand
+# id = appendix row and column
+id	kind	name
+APP-001-country	country	ئافغانىستان
+APP-001-capital	capital	كابۇل
+APP-001-currency	currency	ئافغانى
+APP-002-country	country	ئەرەب بىرلەشمە خەلىپىلىكى
+APP-002-capital	capital	ئابۇدەبى
+APP-002-currency	currency	دىرھەم
+APP-003-country	country	ئەرمېنىيە
+APP-003-capital	capital	يېرېۋان
+APP-003-currency	currency	دىرەم
+APP-004-country	country	ئەزەربەيجان
+APP-004-capital	capital	باكۇ
+APP-004-currency	currency	مانات
+APP-005-country	country	باڭلادىش
+APP-005-capital	capital	داكا
+APP-005-currency	currency	تاكا
+APP-006-country	country	بەھرەين
+APP-006-capital	capital	ماناما
+APP-006-currency	currency	دىنار
+APP-007-country	country	بۇتان
+APP-007-capital	capital	تىمپۇ
+APP-007-currency	currency	نىگۇلترۇم
+APP-008-country	country	بىرما
+APP-008-capital	capital	رانگون
+APP-008-currency	currency	كىيات
+APP-009-country	country	بىرۇنېي
+APP-009-capital	capital	سېرى بېگاۋان
+APP-009-currency	currency	دوللار
+APP-010-country	country	پاكىستان
+APP-010-capital	capital	ئىسلامئاباد
+APP-010-currency	currency	رۇپىيە
+APP-011-country	country	پەلەستىن
+APP-011-capital	capital	يېرۇسالېم
+APP-012-country	country	تاجىكىستان
+APP-012-capital	capital	دۈشەنبە
+APP-012-currency	currency	سامانى
+APP-013-country	country	تايلاند
+APP-013-capital	capital	باڭكوك
+APP-013-currency	currency	باخت
+APP-014-country	country	تۈركمەنىستان
+APP-014-capital	capital	ئاشخاباد
+APP-014-currency	currency	مانات
+APP-015-country	country	تۈركىيە
+APP-015-capital	capital	ئەنقەرە
+APP-015-currency	currency	لىرا
+APP-016-country	country	جۇڭگو (خىتاي)
+APP-016-capital	capital	بېيجىڭ
+APP-016-currency	currency	يۈەن
+APP-017-country	country	چاۋشيەن
+APP-017-capital	capital	پىيوڭياڭ
+APP-017-currency	currency	ۋون
+APP-018-country	country	سەئۇدى ئەرەبىستان
+APP-018-capital	capital	رىياد
+APP-018-currency	currency	رىيال
+APP-019-country	country	سۇرىيە
+APP-019-capital	capital	دەمەشق
+APP-019-currency	currency	سۇرىيە پۇندى
+APP-020-country	country	سىپرۇس
+APP-020-capital	capital	نىكوزىيە
+APP-020-currency	currency	پۇند
+APP-021-country	country	سىرى لانكا
+APP-021-capital	capital	كولومبو
+APP-021-currency	currency	رۇپىيە
+APP-022-country	country	سىككىم
+APP-022-capital	capital	گاڭتوك
+APP-022-currency	currency	رۇپىيە
+APP-023-country	country	سىنگاپور
+APP-023-capital	capital	سىنگاپور
+APP-023-currency	currency	دوللار
+APP-024-country	country	شەرقىي تىمور
+APP-024-capital	capital	دىلى
+APP-024-currency	currency	دوللار
+APP-025-country	country	فىلىپپىن
+APP-025-capital	capital	مانىلا
+APP-025-currency	currency	پېسو
+APP-026-country	country	قاتار
+APP-026-capital	capital	دوھا
+APP-026-currency	currency	رىيال
+APP-027-country	country	قازاقىستان
+APP-027-capital	capital	ئاستانا
+APP-027-currency	currency	تەڭگە
+APP-028-country	country	قىرغىزىستان
+APP-028-capital	capital	بىشكەك
+APP-028-currency	currency	سوم
+APP-029-country	country	كامبودژا
+APP-029-capital	capital	فىنوم پېن
+APP-029-currency	currency	رىئېل
+APP-030-country	country	كورېيە
+APP-030-capital	capital	سېئۇل
+APP-030-currency	currency	ۋون
+APP-031-country	country	كۇۋەيت
+APP-031-capital	capital	كۇۋەيت
+APP-031-currency	currency	دىنار
+APP-032-country	country	گىرۇزىيە
+APP-032-capital	capital	تىبىلىس
+APP-032-currency	currency	لارى
+APP-033-country	country	لائوس
+APP-033-capital	capital	ۋىيېنتيان
+APP-033-currency	currency	كىپ
+APP-034-country	country	لىۋان
+APP-034-capital	capital	بېيرۇت
+APP-034-currency	currency	پۇند
+APP-035-country	country	مالايشىيا
+APP-035-capital	capital	كۇئالا لۇمپۇر
+APP-035-currency	currency	رىڭگىت
+APP-036-country	country	مالدىۋې
+APP-036-capital	capital	مالې
+APP-036-currency	currency	رۇفىيە
+APP-037-country	country	موڭغۇلىيە
+APP-037-capital	capital	ئۇلانباتور
+APP-037-currency	currency	تۈگرىك
+APP-038-country	country	نېپال
+APP-038-capital	capital	كاتماندۇ
+APP-038-currency	currency	رۇپىيە
+APP-039-country	country	ھىندونېزىيە
+APP-039-capital	capital	جاكارتا
+APP-039-currency	currency	رۇپىيە
+APP-040-country	country	ھىندىستان
+APP-040-capital	capital	يېڭى دېھلى
+APP-040-currency	currency	رۇپىيە
+APP-041-country	country	ئومان
+APP-041-capital	capital	مەسقات
+APP-041-currency	currency	ئومان رىيالى
+APP-042-country	country	ئۆزبېكىستان
+APP-042-capital	capital	تاشكەنت
+APP-042-currency	currency	سوم
+APP-043-country	country	ۋىيېتنام
+APP-043-capital	capital	خانوي
+APP-043-currency	currency	دوڭ
+APP-044-country	country	ئىراق
+APP-044-capital	capital	باغداد
+APP-044-currency	currency	دىنار
+APP-045-country	country	ئىران
+APP-045-capital	capital	تېھران
+APP-045-currency	currency	رىيال
+APP-046-country	country	ئىسرائىلىيە
+APP-046-capital	capital	تېل ئاۋىۋ
+APP-046-currency	currency	يېڭى شېكېل
+APP-047-country	country	ئىيوردانىيە
+APP-047-capital	capital	ئاممان
+APP-047-currency	currency	دىنار
+APP-048-country	country	ياپونىيە
+APP-048-capital	capital	توكيو
+APP-048-currency	currency	يېن
+APP-049-country	country	يەمەن
+APP-049-capital	capital	سانائا
+APP-049-currency	currency	رىيال
+APP-050-country	country	ئالبانىيە
+APP-050-capital	capital	تىرانا
+APP-050-currency	currency	لېك
+APP-051-country	country	ئاندوررا بەگلىكى
+APP-051-capital	capital	ئاندوررا
+APP-051-currency	currency	پېزېتا
+APP-052-country	country	ئاۋسترىيە
+APP-052-capital	capital	ۋىيېننا
+APP-052-currency	currency	ياۋرو
+APP-053-country	country	ئەنگلىيە
+APP-053-capital	capital	لوندون
+APP-053-currency	currency	پۇند
+APP-054-country	country	بوسنىيە - گېرتسېگوۋىنا
+APP-054-capital	capital	سارايېۋو
+APP-054-currency	currency	تېگىشمە مارك
+APP-055-country	country	بۇلغارىيە
+APP-055-capital	capital	سوفىيە
+APP-055-currency	currency	لېۋ
+APP-056-country	country	بېلارۇسىيە
+APP-056-capital	capital	مىنسك
+APP-056-currency	currency	رۇبلى
+APP-057-country	country	بېلگىيە
+APP-057-capital	capital	بىريۇسسېل
+APP-057-currency	currency	ياۋرو
+APP-058-country	country	پورتۇگالىيە
+APP-058-capital	capital	لىسبون
+APP-058-currency	currency	ياۋرو
+APP-059-country	country	پولشا
+APP-059-capital	capital	ۋارشاۋا
+APP-059-currency	currency	زىلوتى
+APP-060-country	country	چېخ
+APP-060-capital	capital	پىراگا
+APP-060-currency	currency	كورۇنا
+APP-061-country	country	دانىيە
+APP-061-capital	capital	كوپېنھاگېن
+APP-061-currency	currency	كىرون
+APP-062-country	country	رومىنىيە
+APP-062-capital	capital	بۇخارېست
+APP-062-currency	currency	ياۋرو
+APP-063-country	country	رۇسىيە
+APP-063-capital	capital	موسكۋا
+APP-063-currency	currency	رۇبلى
+APP-064-country	country	سان مارىنو
+APP-064-capital	capital	سان مارىنو
+APP-064-currency	currency	لىرا
+APP-065-country	country	سېربىيە - مونتېنېگرو
+APP-065-capital	capital	بېلگراد
+APP-065-currency	currency	دىنار
+APP-066-country	country	سىلوۋاكىيە
+APP-066-capital	capital	بىراتىسلاۋا
+APP-066-currency	currency	كورۇنا
+APP-067-country	country	سىلوۋېنىيە
+APP-067-capital	capital	لىيۇبلىيانا
+APP-067-currency	currency	تولار
+APP-068-country	country	شىۋېتسىيە
+APP-068-capital	capital	سىتوكھولم
+APP-068-currency	currency	كىرونا
+APP-069-country	country	شىۋېيتسارىيە
+APP-069-capital	capital	بېرن
+APP-069-currency	currency	فىرانك
+APP-070-country	country	فائېرو تاقىم ئاراللىرى (دانىيە)
+APP-070-capital	capital	تورسخاۋن
+APP-070-currency	currency	كىرون
+APP-071-country	country	فىرانسىيە
+APP-071-capital	capital	پارىژ
+APP-071-currency	currency	ياۋرو
+APP-072-country	country	فىنلاندىيە
+APP-072-capital	capital	خېلسىنكى
+APP-072-currency	currency	ياۋرو
+APP-073-country	country	كىرودىيە
+APP-073-capital	capital	زاگرېب
+APP-073-currency	currency	كۇنا
+APP-074-country	country	گوللاندىيە
+APP-074-capital	capital	ئامستېردام
+APP-074-currency	currency	ياۋرو
+APP-075-country	country	گېرمانىيە
+APP-075-capital	capital	بېرلىن
+APP-075-currency	currency	ياۋرو
+APP-076-country	country	گىرېتسىيە
+APP-076-capital	capital	ئافېنا
+APP-076-currency	currency	ياۋرو
+APP-077-country	country	لاتۋىيە
+APP-077-capital	capital	رىگا
+APP-077-currency	currency	لات
+APP-078-country	country	لىتۋانىيە
+APP-078-capital	capital	ۋىلنيۇس
+APP-078-currency	currency	لىتاس
+APP-079-country	country	لىچتېنشتېين بەگلىكى
+APP-079-capital	capital	ۋادۇز
+APP-079-currency	currency	فىرانك
+APP-080-country	country	لىيۇكسېمبۇرگ
+APP-080-capital	capital	لىيۇكسېمبۇرگ
+APP-080-currency	currency	ياۋرو
+APP-081-country	country	ماكېدونىيە
+APP-081-capital	capital	سىكوپژې
+APP-081-currency	currency	دىنار
+APP-082-country	country	مالتا
+APP-082-capital	capital	ۋاللېتتا
+APP-082-currency	currency	پۇند
+APP-083-country	country	مولدوۋا
+APP-083-capital	capital	كىشىنېۋ
+APP-083-currency	currency	لېئۇ
+APP-084-country	country	موناكو
+APP-084-capital	capital	موناكو
+APP-084-currency	currency	فىرانك
+APP-085-country	country	نورۋېگىيە
+APP-085-capital	capital	ئوسلو
+APP-085-currency	currency	كىرون
+APP-086-country	country	ئۇكرائىنا
+APP-086-capital	capital	كىيېۋ
+APP-086-currency	currency	گىرىۋنا
+APP-087-country	country	ۋاتىكان
+APP-087-capital	capital	ۋاتىكان
+APP-087-currency	currency	لىرا
+APP-088-country	country	ۋېنگىرىيە
+APP-088-capital	capital	بۇداپېشت
+APP-088-currency	currency	فورېنت
+APP-089-country	country	ئىرېلاندىيە
+APP-089-capital	capital	دۇبلىن
+APP-089-currency	currency	ياۋرو
+APP-090-country	country	ئېستونىيە
+APP-090-capital	capital	تاللىن
+APP-090-currency	currency	كىرون
+APP-091-country	country	ئىسپانىيە
+APP-091-capital	capital	مادرىد
+APP-091-currency	currency	ياۋرو
+APP-092-country	country	ئىتالىيە
+APP-092-capital	capital	رىم
+APP-092-currency	currency	ياۋرو
+APP-093-country	country	ئىسلاندىيە
+APP-093-capital	capital	رېيكياۋىك
+APP-093-currency	currency	كىرونا
+APP-094-country	country	ئالجىرىيە
+APP-094-capital	capital	ئالجىر
+APP-094-currency	currency	دىنار
+APP-095-country	country	ئانگولا
+APP-095-capital	capital	لۇئاندا
+APP-095-currency	currency	كىۋانزا
+APP-096-country	country	بوتسۋانا
+APP-096-capital	capital	گابورون
+APP-096-currency	currency	پۇلا
+APP-097-country	country	بۇركىنا فاسو
+APP-097-capital	capital	ۋاگادۇگۇ
+APP-097-currency	currency	ئافرىقا فىرانكى
+APP-098-country	country	بۇرۇندى
+APP-098-capital	capital	بۇجۇمبۇرا
+APP-098-currency	currency	فىرانك
+APP-099-country	country	بېنىن
+APP-099-capital	capital	پورتو نوۋو
+APP-099-currency	currency	ئافرىقا فىرانكى
+APP-100-country	country	تانزانىيە
+APP-100-capital	capital	دارېس سالام
+APP-100-currency	currency	شىللىڭ
+APP-101-country	country	توگو
+APP-101-capital	capital	لومې
+APP-101-currency	currency	ئافرىقا فىرانكى
+APP-102-country	country	تۇنىس
+APP-102-capital	capital	تۇنىس
+APP-102-currency	currency	دىنار
+APP-103-country	country	جەنۇبىي ئافرىقا
+APP-103-capital	capital	پىرېتورىيە
+APP-103-currency	currency	راند
+APP-104-country	country	جىبۇتى
+APP-104-capital	capital	جىبۇتى
+APP-104-currency	currency	فىرانك
+APP-105-country	country	چاد
+APP-105-capital	capital	نىجامېنا
+APP-105-currency	currency	ئافرىقا فىرانكى
+APP-106-country	country	دېموكراتىك كونگو
+APP-106-capital	capital	كىنشاسا
+APP-106-currency	currency	فىرانك
+APP-107-country	country	رېئونىيون (فىرانسىيە)
+APP-107-capital	capital	سايىنت - دېنى
+APP-107-currency	currency	ياۋرو
+APP-108-country	country	رىۋاندا
+APP-108-capital	capital	كىگالى
+APP-108-currency	currency	فىرانك
+APP-109-country	country	زامبىيە
+APP-109-capital	capital	لۇساكا
+APP-109-currency	currency	كىۋاچا
+APP-110-country	country	زىمبابۋې
+APP-110-capital	capital	ھارارې
+APP-110-currency	currency	دوللار
+APP-111-country	country	سان تومې ۋە پىرىنسىپى
+APP-111-capital	capital	سان تومې
+APP-111-currency	currency	دوبرا
+APP-112-country	country	سايىنت ھېلېنا ۋە ئاسسېنسىيون ئارىلى (ئەنگلىيە)
+APP-112-capital	capital	جېمىستوۋن، جورجىتوۋن
+APP-112-currency	currency	پۇند
+APP-113-country	country	سومالى
+APP-113-capital	capital	مۇقدىشو
+APP-113-currency	currency	شىللىڭ
+APP-114-country	country	سۇدان
+APP-114-capital	capital	خارتۇم
+APP-114-currency	currency	پۇند
+APP-115-country	country	سېررالېئون
+APP-115-capital	capital	فىرېتوۋن
+APP-115-currency	currency	لېئون
+APP-116-country	country	سېنېگال
+APP-116-capital	capital	داكار
+APP-116-currency	currency	ئافرىقا فىرانكى
+APP-117-country	country	سېيشېل
+APP-117-capital	capital	ۋىكتورىيە
+APP-117-currency	currency	رۇپىيە
+APP-118-country	country	سىۋېزىلاند
+APP-118-capital	capital	مىبابانې
+APP-118-currency	currency	لىلانگېنى
+APP-119-country	country	غەربىي سەھرا
+APP-119-capital	capital	لايوئۇن
+APP-119-currency	currency	دىرھەم
+APP-120-country	country	كامېرون
+APP-120-capital	capital	يائۇندې
+APP-120-currency	currency	ئافرىقا فىرانكى
+APP-121-country	country	كوتېدىۋويرې
+APP-121-capital	capital	يامۇسسۇكرو
+APP-121-currency	currency	ئافرىقا فىرانكى
+APP-122-country	country	كومورو
+APP-122-capital	capital	مورونى
+APP-122-currency	currency	ئافرىقا فىرانكى
+APP-123-country	country	كونگو
+APP-123-capital	capital	بىراززاۋىل
+APP-123-currency	currency	ئافرىقا فىرانكى
+APP-124-country	country	كېنىيە
+APP-124-capital	capital	نايروبى
+APP-124-currency	currency	شىللىڭ
+APP-125-country	country	گابون
+APP-125-capital	capital	لىبرېۋىل
+APP-125-currency	currency	ئافرىقا فىرانكى
+APP-126-country	country	گامبىيە
+APP-126-capital	capital	بانجۇل
+APP-126-currency	currency	دالاسى
+APP-127-country	country	گانا
+APP-127-capital	capital	ئاككرا
+APP-127-currency	currency	سېدى
+APP-128-country	country	گىۋىنېيە
+APP-128-capital	capital	كوناكرى
+APP-128-currency	currency	فىرانك
+APP-129-country	country	گىۋىنېيە - بىسسائۇ
+APP-129-capital	capital	بىسسائۇ
+APP-129-currency	currency	پېسو
+APP-130-country	country	لېسوتو
+APP-130-capital	capital	ماسېرۇ
+APP-130-currency	currency	لوتى
+APP-131-country	country	لىبېرىيە
+APP-131-capital	capital	مونروۋىيە
+APP-131-currency	currency	دوللار
+APP-132-country	country	لىۋىيە
+APP-132-capital	capital	تىرىپولى
+APP-132-currency	currency	دىنار
+APP-133-country	country	ماداغاسقار
+APP-133-capital	capital	تانانارىۋ
+APP-133-currency	currency	ماداغاسقار فىرانكى
+APP-134-country	country	ماراكەش
+APP-134-capital	capital	رابات
+APP-134-currency	currency	دىرھەم
+APP-135-country	country	مالاۋى
+APP-135-capital	capital	لىلونگۋې
+APP-135-currency	currency	مالاۋى كىۋاچاسى
+APP-136-country	country	مالى
+APP-136-capital	capital	باماكو
+APP-136-currency	currency	ئافرىقا فىرانكى
+APP-137-country	country	ماۋرىتىئۇس
+APP-137-capital	capital	لۇئىس پورتى
+APP-137-currency	currency	رۇپىيە
+APP-138-country	country	ماۋرىتانىيە
+APP-138-capital	capital	نوۋاكشوت
+APP-138-currency	currency	ئۇگۇييا
+APP-139-country	country	موزامبىك
+APP-139-capital	capital	ماپۇتو
+APP-139-currency	currency	مېتىكال
+APP-140-country	country	مىسىر
+APP-140-capital	capital	قاھىرە
+APP-140-currency	currency	پۇند
+APP-141-country	country	نامىبىيە
+APP-141-capital	capital	ۋىندخوك
+APP-141-currency	currency	راند
+APP-142-country	country	نىگېر
+APP-142-capital	capital	نىيامېي
+APP-142-currency	currency	ئافرىقا فىرانكى
+APP-143-country	country	نىگېرىيە
+APP-143-capital	capital	ئابۇجا
+APP-143-currency	currency	نايرا
+APP-144-country	country	ئوتتۇرا ئافرىقا
+APP-144-capital	capital	بانگى
+APP-144-currency	currency	ئافرىقا فىرانكى
+APP-145-country	country	ئۇگاندا
+APP-145-capital	capital	كامپالا
+APP-145-currency	currency	شىللىڭ
+APP-146-country	country	ئېرىترېيە
+APP-146-capital	capital	ئاسمارا
+APP-146-currency	currency	ناكفا
+APP-147-country	country	ئېفىيوپىيە
+APP-147-capital	capital	ئەددىس - ئەبېبە
+APP-147-currency	currency	بىر
+APP-148-country	country	ئېكۋاتور گىۋىنېيەسى
+APP-148-capital	capital	مالابوئا
+APP-148-currency	currency	ئېكۋېلې
+APP-149-country	country	يېشىل تۇمشۇق
+APP-149-capital	capital	پىرايا
+APP-149-currency	currency	ئېسكۇدو
+APP-150-country	country	ئامېرىكىغا قاراشلىق ساموئا
+APP-150-capital	capital	پاگو - پاگو
+APP-150-currency	currency	دوللار
+APP-151-country	country	ئاۋسترالىيە
+APP-151-capital	capital	كانبېررا
+APP-151-currency	currency	دوللار
+APP-152-country	country	پاپۇئا يېڭى گىۋىنېيەسى
+APP-152-capital	capital	مورېسبى
+APP-152-currency	currency	كىنا
+APP-153-country	country	پالاۋ
+APP-153-capital	capital	كورور
+APP-153-currency	currency	دوللار
+APP-154-country	country	پىتكاير تاقىم ئاراللىرى (ئەنگلىيە)
+APP-154-capital	capital	ئادامستوۋن
+APP-154-currency	currency	دوللار
+APP-155-country	country	توكېلاۋ (يېڭى زېلاندىيە)
+APP-155-capital	capital	فاكاۋفو
+APP-155-currency	currency	دوللار
+APP-156-country	country	تونگا
+APP-156-capital	capital	نۇكۇئالوفا
+APP-156-currency	currency	پائانگا
+APP-157-country	country	تۇۋالۇ
+APP-157-capital	capital	فۇنافۇتى
+APP-157-currency	currency	دوللار
+APP-158-country	country	غەربىي ساموئا
+APP-158-capital	capital	ئاپىيە
+APP-158-currency	currency	تالا
+APP-159-country	country	سولومون تاقىم ئاراللىرى
+APP-159-capital	capital	خونيارا
+APP-159-currency	currency	دوللار
+APP-160-country	country	شىمالىي مارىيانا تاقىم ئاراللىرى
+APP-160-capital	capital	سايپان
+APP-160-currency	currency	دوللار
+APP-161-country	country	فىجى
+APP-161-capital	capital	سۇۋا
+APP-161-currency	currency	دوللار
+APP-162-country	country	فىرانسىيەگە قاراشلىق پولىنېرىيە
+APP-162-capital	capital	پاپىت
+APP-162-currency	currency	تىنچ ئوكيان فىرانكى
+APP-163-country	country	كۇك تاقىم ئاراللىرى (يېڭى زېلاندىيە)
+APP-163-capital	capital	ئاۋارۇئا
+APP-163-currency	currency	دوللار
+APP-164-country	country	كىرىباتى
+APP-164-capital	capital	تاراۋا
+APP-164-currency	currency	دوللار
+APP-165-country	country	گۇئام ئارىلى (ئا ق ش)
+APP-165-capital	capital	ئاگانىيە
+APP-165-currency	currency	دوللار
+APP-166-country	country	مارشال تاقىم ئاراللىرى
+APP-166-capital	capital	ماجۇرو
+APP-166-currency	currency	دوللار
+APP-167-country	country	مىكرونېزىيە فېدېراتسىيەسى
+APP-167-capital	capital	كولونىيە
+APP-167-currency	currency	دوللار
+APP-168-country	country	ناۋرۇ
+APP-168-capital	capital	يارېن رايونى
+APP-168-currency	currency	دوللار
+APP-169-country	country	نىيۇئې ئارىلى (يېڭى زېلاندىيە)
+APP-169-capital	capital	ئالوفى
+APP-169-currency	currency	دوللار
+APP-170-country	country	ۋاللىس ۋە فۇتۇنا تاقىم ئاراللىرى (فىرانسىيە)
+APP-170-capital	capital	ماتا - ئۇتۇ
+APP-170-currency	currency	تىنچ ئوكيان فىرانكى
+APP-171-country	country	ۋانۇ ئاتۇ
+APP-171-capital	capital	ۋىلا پورتى
+APP-171-currency	currency	ۋاتۇ
+APP-172-country	country	يېڭى كالېدونىيە (فىرانسىيە)
+APP-172-capital	capital	نۇمېئا
+APP-172-currency	currency	ياۋرو
+APP-173-country	country	يېڭى زېلاندىيە
+APP-173-capital	capital	ۋېللىڭتون
+APP-173-currency	currency	دوللار
+APP-174-country	country	ئارۇبا
+APP-174-capital	capital	ئورانيېستاد
+APP-174-currency	currency	فىلورىن
+APP-175-country	country	ئارگېنتىنا
+APP-175-capital	capital	بۇئېنۇس ئايرېس
+APP-175-currency	currency	پېسو
+APP-176-country	country	ئامېرىكا
+APP-176-capital	capital	ۋاشىنگتون
+APP-176-currency	currency	دوللار
+APP-177-country	country	ئامېرىكىغا قاراشلىق ۋىرگىن تاقىم ئاراللىرى
+APP-177-capital	capital	چارلوت ئامالىيە
+APP-177-currency	currency	دوللار
+APP-178-country	country	ئانتىگۋا ۋە باربۇدا
+APP-178-capital	capital	سانت جون
+APP-178-currency	currency	دوللار
+APP-179-country	country	ئانگۋىللا (ئەنگلىيە)
+APP-179-capital	capital	ۋاللېي
+APP-179-currency	currency	پۇند
+APP-180-country	country	ئەنگلىيەگە قاراشلىق ۋىرگىن تاقىم ئاراللىرى
+APP-180-capital	capital	رود
+APP-180-currency	currency	پۇند
+APP-181-country	country	باربادوس
+APP-181-capital	capital	بىرىجتوۋن
+APP-181-currency	currency	دوللار
+APP-182-country	country	باھاما
+APP-182-capital	capital	ناسسائۇ
+APP-182-currency	currency	دوللار
+APP-183-country	country	بولىۋىيە
+APP-183-capital	capital	سۇكرې
+APP-183-currency	currency	بولىۋىيانو
+APP-184-country	country	بېرمۇدا تاقىم ئاراللىرى (ئەنگلىيە)
+APP-184-capital	capital	ھامىلتون
+APP-184-currency	currency	پۇند
+APP-185-country	country	بېلىز
+APP-185-capital	capital	بېلموپان
+APP-185-currency	currency	دوللار
+APP-186-country	country	بىرازىلىيە
+APP-186-capital	capital	بىرازىلىيە
+APP-186-currency	currency	رىئال
+APP-187-country	country	پاراگۋاي
+APP-187-capital	capital	ئاسۇنسىيون
+APP-187-currency	currency	گۇئارانى
+APP-188-country	country	پاناما
+APP-188-capital	capital	پاناما
+APP-188-currency	currency	بالبوئا
+APP-189-country	country	پۇئېرتو رىكو (ئا ق ش)
+APP-189-capital	capital	سان خۇئان
+APP-189-currency	currency	دوللار
+APP-190-country	country	پېرۇ
+APP-190-capital	capital	لىما
+APP-190-currency	currency	يېڭى سول
+APP-191-country	country	تۇركس ۋە كايكوس تاقىم ئاراللىرى (ئەنگلىيە)
+APP-191-capital	capital	كوكبۇرن توۋن
+APP-191-currency	currency	پۇند
+APP-192-country	country	تىرىنىداد ۋە توباگو
+APP-192-capital	capital	ئىسپانىيە پورتى
+APP-192-currency	currency	دوللار
+APP-193-country	country	چىلى
+APP-193-capital	capital	سانتىياگو
+APP-193-currency	currency	چىلى پېسوسى
+APP-194-country	country	ھايتى
+APP-194-capital	capital	پورت - ئو - پىرىنس
+APP-194-currency	currency	گوئۇرد
+APP-195-country	country	ھوندۇراس
+APP-195-capital	capital	تېگۇسىگالپا
+APP-195-currency	currency	لېمپىرا
+APP-196-country	country	دومىنىكا
+APP-196-capital	capital	روسېئاۋ
+APP-196-currency	currency	دوللار
+APP-197-country	country	دومىنىكا جۇمھۇرىيىتى
+APP-197-capital	capital	سانتو دومىنگو
+APP-197-currency	currency	پېسو
+APP-198-country	country	سالۋادور
+APP-198-capital	capital	سان سالۋادور
+APP-198-currency	currency	كولون
+APP-199-country	country	سايىنت پىئېر ئارىلى ۋە مىكېلون تاقىم ئاراللىرى
+APP-199-capital	capital	سايىنت پىئېر
+APP-199-currency	currency	ياۋرو
+APP-200-country	country	سايىنت كىرىستوفېر ۋە نېۋىس
+APP-200-capital	capital	باسسېتېر
+APP-200-currency	currency	دوللار
+APP-201-country	country	سايىنت لۇسىيە
+APP-201-capital	capital	كاسترىيېس
+APP-201-currency	currency	دوللار
+APP-202-country	country	سايىنت ۋىنسېنت ۋە گىرېنادىنېس
+APP-202-capital	capital	كىڭستوۋن
+APP-202-currency	currency	دوللار
+APP-203-country	country	سۇرىنام
+APP-203-capital	capital	پارامارىبو
+APP-203-currency	currency	گىلدېر
+APP-204-country	country	فىرانسىيەگە قاراشلىق گىۋىيانا
+APP-204-capital	capital	كايېننې
+APP-204-currency	currency	ياۋرو
+APP-205-country	country	كايمان تاقىم ئاراللىرى (ئەنگلىيە)
+APP-205-capital	capital	جورجتوۋن
+APP-205-currency	currency	دوللار
+APP-206-country	country	كانادا
+APP-206-capital	capital	ئوتتاۋا
+APP-206-currency	currency	دوللار
+APP-207-country	country	كوستارىكا
+APP-207-capital	capital	سان خوسې
+APP-207-currency	currency	كولون
+APP-208-country	country	كولومبىيە
+APP-208-capital	capital	سانتافې بوگوتا
+APP-208-currency	currency	پېسو
+APP-209-country	country	كۇبا
+APP-209-capital	capital	ھاۋانا
+APP-209-currency	currency	پېسو
+APP-210-country	country	گوللاندىيەگە قاراشلىق ئانتىللېس
+APP-210-capital	capital	ۋىللېمستاد
+APP-210-currency	currency	گىلدېر
+APP-211-country	country	گىرېنادا
+APP-211-capital	capital	سايىنت جورج
+APP-211-currency	currency	دوللار
+APP-212-country	country	گىرېنلاند
+APP-212-capital	capital	گوتخاب
+APP-212-currency	currency	كىرون
+APP-213-country	country	گىۋاتېمالا
+APP-213-capital	capital	گىۋاتېمالا
+APP-213-currency	currency	كېتزال
+APP-214-country	country	گىۋادېلۇپ (فىرانسىيە)
+APP-214-capital	capital	باسسې - تېر
+APP-214-currency	currency	ياۋرو
+APP-215-country	country	گىۋىيانا
+APP-215-capital	capital	جورجتوۋن
+APP-215-currency	currency	دوللار
+APP-216-country	country	مارتىنىكا (فىرانسىيە)
+APP-216-capital	capital	فورت - دې - فىرانسىيە
+APP-216-currency	currency	ياۋرو
+APP-217-country	country	مونتسېررات (ئەنگلىيە)
+APP-217-capital	capital	پىلىموئۇت
+APP-217-currency	currency	پۇند
+APP-218-country	country	مېكسىكا
+APP-218-capital	capital	مېكسىكا
+APP-218-currency	currency	پېسو
+APP-219-country	country	نىكاراگۇئا
+APP-219-capital	capital	ماناگۇئا
+APP-219-currency	currency	كوردوبا
+APP-220-country	country	ئۇرۇگۋاي
+APP-220-capital	capital	مونتېۋىدېئو
+APP-220-currency	currency	يېڭى پېسو
+APP-221-country	country	ۋېنېزۇئېلا
+APP-221-capital	capital	كاراكاس
+APP-221-currency	currency	بولىۋار
+APP-222-country	country	ئېكۋادور
+APP-222-capital	capital	كىتو
+APP-222-currency	currency	سۇكرې
+APP-223-country	country	يامايكا
+APP-223-capital	capital	كىڭستون
+APP-223-currency	currency	دوللار

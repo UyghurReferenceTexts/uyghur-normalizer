@@ -12,12 +12,14 @@ Only rows checked against the scan by hand ("verified") can tell these
 apart, so only they fail the test. Hits on unverified rows are listed for
 the headword audit; run  python tools/lexicon_review.py  for the full queue.
 
-The calque pass is excluded on purpose: it replaces real, attested words
-by editorial choice, so the dictionaries cannot validate it.
+The calque pass is excluded from that check on purpose: it replaces real,
+attested words by editorial choice, so the dictionaries cannot validate its
+targets. They can still show that a short rule does not eat the beginning of
+an unrelated word (يىڭ "battalion" in يىڭنە "needle"), and that is tested.
 
 The snapshot is rebuilt with tools/build_lexicon_snapshot.py.
 """
-import csv, gzip, os, sys, unittest
+import csv, gzip, os, re, sys, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -28,7 +30,13 @@ from uyghur_normalizer import load_map, build_pattern, process_text, Report  # n
 MAP_DIR = os.path.join(ROOT, 'normalizer')
 DATA = os.path.join(HERE, 'data')
 ORTHO = ['era_map.tsv', 'imla_loan_map.tsv']   # pass order, calque excluded
+CALQUE = 'calque_map.tsv'
 USAGE = 'usage_map.tsv'                          # opt-in pass 0, tested with ORTHO
+
+# What may follow a calque stem inside one written word, in order: derivation,
+# plural, possessive, case, مۇ. Anything else means another word begins there.
+TAIL = re.compile('(شۇناس|سىمان)?(چى|چە)?(ل[ىۇ]ق|ل[ىۈ]ك)?(لار|لەر)?(لىرى|سى|ى)?'
+                  '(نىڭ|نى|غا|گە|قا|كە|دا|دە|تا|تە|دىن|تىن)?(مۇ)?')
 
 
 def tsv(path, opener=open):
@@ -89,6 +97,20 @@ class TestLexicon(unittest.TestCase):
                         for r, got, fired in bad[:40])
         if bad:
             self.fail(f'{len(bad)} verified headword(s) rewritten with --usage:\n{msg}')
+
+    def test_calque_rules_do_not_eat_other_words(self):
+        """يىڭ -> باتالىيون would turn يىڭنىلىق into باتالىيوننىلۇق."""
+        rules = load_map(os.path.join(MAP_DIR, CALQUE), CALQUE, quiet=True)
+        pat, lookup = build_pattern(rules)
+        for r in self.lexicon:
+            if r['status'] != 'verified':
+                continue
+            for m in pat.finditer(r['form']):
+                if TAIL.fullmatch(m.group('sfx')):
+                    continue
+                word = m.group(0)
+                with self.subTest(rule=m.group('lhs'), word=word, row=r['row_id']):
+                    self.assertEqual(process_text(word, [(pat, lookup)], Report()), word)
 
     def test_unverified_headwords_report(self):
         """Never fails. Reports hits on unchecked rows for the headword audit."""

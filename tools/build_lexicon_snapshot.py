@@ -17,11 +17,15 @@ merely lists the unverified ones for the headword audit.
         --imla imla_lughiti_2009.xlsx \
         --izahliq izahliq_lughet_2011_v1.xlsx izahliq_lughet_2011_v2.xlsx
 
+The country, capital and currency names in the appendix of [1] are not in the
+dictionary sheets. They are read from tests/data/country_names_2011.tsv.
+
 Requires openpyxl (tooling only; the normalizer itself has no dependencies).
 """
-import argparse, gzip, io, os, re, unicodedata
+import argparse, csv, gzip, io, os, re, unicodedata
 import openpyxl
 
+COUNTRY = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tests', 'data', 'country_names_2011.tsv')
 SEP = re.compile(r'\s*(?:←|→|=|\||\(|\)|_|;|؛|،|,|:|\*|\d+)\s*')
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tests', 'data', 'lexicon_snapshot.tsv.gz')
 
@@ -73,6 +77,11 @@ def main():
                 if r[col]:
                     for p in phrases(r[col]):
                         add(p, '2011', r['id'], r['st'], r['scan'])
+
+    with open(COUNTRY, encoding='utf-8') as fh:
+        for r in csv.DictReader((l for l in fh if not l.startswith('#')), delimiter='\t'):
+            for p in phrases(r['name']):
+                add(p, '2011', r['id'], 'verified', '')
 
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     # mtime=0 keeps the archive byte-identical when the data has not changed,

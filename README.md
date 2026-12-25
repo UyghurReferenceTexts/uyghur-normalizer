@@ -1,6 +1,6 @@
 # uyghur-normalizer
 
-Release 4.0.0 (2026-11-29).
+Release 5.0.0 (2026-12-25).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22000836.svg)](https://doi.org/10.5281/zenodo.22000836)
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/UyghurReferenceTexts/uyghur-normalizer/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/UyghurReferenceTexts/uyghur-normalizer)
@@ -10,6 +10,15 @@ Release 4.0.0 (2026-11-29).
 
 Normalizes Uyghur (ئۇيغۇر) text to the 2009 orthographic standard,
 and replaces terminology calqued from Chinese with Uyghur equivalents.
+
+> **Now based on fully verified dictionaries.** Release 5.0.0 is the first
+> version built on headword lists in which every entry has been checked by hand
+> against the scanned page. The lists come from three printed Uyghur
+> dictionaries: the 2009 orthography dictionary, the 2011 explanatory
+> dictionary (2 volumes) and the 1990s explanatory dictionary (6 volumes),
+> 132,344 written forms in all. They are published as
+> [uyghur-headword-lists v1.6.0](https://github.com/UyghurReferenceTexts/uyghur-headword-lists),
+> and they are the gold standard for every future change to this tool.
 
 No dependencies and no network. Python 3.10+.
 
@@ -21,8 +30,8 @@ python uyghur_normalizer.py --in text.txt --apply    # write text_fixed.txt
 It never edits in place, and by default it writes nothing at all.
 
 **Companion dataset:** [uyghur-headword-lists](https://github.com/UyghurReferenceTexts/uyghur-headword-lists)
-([Hugging Face](https://huggingface.co/datasets/UyghurReferenceTexts/uyghur-headword-lists)), the audited headword lists of the dictionaries
-below. Every map in this repository is checked against them.
+([Hugging Face](https://huggingface.co/datasets/UyghurReferenceTexts/uyghur-headword-lists)), the hand-verified headword lists of the three
+dictionaries. Every map in this repository is checked against them.
 
 ---
 
@@ -68,6 +77,11 @@ usage. The clearest case is the `ـىيە` class: this tool produces
 `تېررىتورىيەسى`, not the widely-seen `تېررىتورىيىسى`. If you want to match how
 Uyghur is written online today, this is the wrong tool.
 
+The spelling rules in [4] state the exception themselves: words ending in
+`ـىيە` keep their ە before a suffix (`پارتىيەگە`, `ئارمىيەسى`). The end of
+`era_map.tsv` holds one stem rule for each such word (`پارتىيى` →
+`پارتىيە`), so that every inflected form is covered.
+
 ---
 
 ## Suffixes
@@ -79,7 +93,7 @@ harmony, final-consonant voicing, or vowel-versus-consonant ending:
 ```
 زۇڭتۇڭلار  →  پىرېزىدېنتلار    wrong, needs -لەر
 گۇڭشېدە    →  كوممۇنادە        wrong, needs -دا
-داشۆگە     →  ئالىي مەكتەپگە   wrong, needs -كە
+داشۆگە     →  ئۇنىۋېرسىتېتگە   wrong, needs -قا
 ```
 
 So the suffix is re-derived morpheme by morpheme against the replacement. There
@@ -88,6 +102,8 @@ are three outcomes:
 - **safe** — both sides agree, so concatenation cannot change any allomorph.
 - **rewrite** — they disagree and every morpheme is recognized; correct
   allomorphs are emitted.
+  A few loanwords with ې take back suffixes in the dictionaries
+  (`ئۇنىۋېرسىتېتقا`, `ئوبيېكتلار`); these are listed in the code.
 - **decline** — a morpheme is unrecognized, or the replacement carries no
   harmony-bearing vowel. **The text is left untouched** and the case is
   reported.
@@ -121,8 +137,8 @@ the possessive is applied a second time.
 Raising is **off by default**, which is a deliberate and slightly surprising
 choice. The rule is real and productive, but the exceptions are not marginal:
 the `ـىيە` class does not raise, and in a 2009-imla map it dominates. In the era
-map shipped here, 362 of the 364 `ە`-final replacements are in classes that must
-not raise. Turning raising on globally would mean:
+map shipped here, nearly all of the 898 `ە`-final replacements are in classes
+that must not raise. Turning raising on globally would mean:
 
 ```
 پارتىيى + لەر  →  پارتىيىلەر
@@ -275,22 +291,31 @@ The idempotence test is the one that catches real damage. It is how the Kingston
 collision above was found.
 
 `tests/test_lexicon.py` runs the pipeline over every headword and sub-entry of
-[4] and [1] (`tests/data/lexicon_snapshot.tsv.gz`, built from
+[4] and [1], and over the country names in the appendix of [1]
+(`tests/data/lexicon_snapshot.tsv.gz`, built from
 [uyghur-headword-lists](https://github.com/UyghurReferenceTexts/uyghur-headword-lists)). Those are already in the
 target orthography, so nothing may change. Only rows checked by hand against the
 scan can fail the test: the remaining rows were extracted by a model trained on
 web Uyghur, which may have written a web form the book does not print. Hits on
 those are reported instead, and `tools/lexicon_review.py` writes them out with
-their row ids and scan images. Genuine exceptions are listed, with their scans,
+their row ids and scan images. Since 5.0.0 every row has been checked, so
+the whole snapshot is strict. Genuine exceptions are listed, with their scans,
 in `tests/data/lexicon_exceptions.tsv`.
 
 After the headword lists change, rebuild the derived files:
 
 ```bash
 python tools/build_lexicon_snapshot.py --imla <2009 xlsx> --izahliq <2011 vol1> <2011 vol2>
+python tools/build_era_stems.py
 python tools/build_usage_map.py --vol1990 <vol1> ... <vol6>
 python tools/build_provenance.py
 ```
+
+Two more scripts help with editing the maps. `tools/build_calque_map.py` writes
+`calque_map.tsv` from the Excel workbook in which the calques are reviewed, and
+`tools/find_loan_candidates.py` lists old loanword spellings in [2] that
+`imla_loan_map.tsv` does not cover yet. Its list has to be read by a person
+before anything is added.
 
 ---
 
@@ -327,7 +352,8 @@ Sh.U.A.R. Milletler Til-Yéziq Xizmiti Komitéti (comp.); chief compilers
 Hemdulla Abdurehman Imam, Perhat Nur, Esqer Abduqadir.
 Shinjang Xelq Neshriyati, Ürümchi, 2011. ISBN 978-7-228-13933-0.
 (1st ed. 1999, chief editors Abliz Yaqup and Ghenizat Gheyurani.)
-→ Attestation and arbitration.
+→ Attestation and arbitration. The country, capital and currency names in its
+appendix are in `tests/data/country_names_2011.tsv`.
 
 **[2]** ئۇيغۇر ئەدەبىي تىلىنىڭ ئىزاھلىق لۇغىتى، 1–6 توم
 *Uyghur edebiy tilining izahliq lughiti*, vols. 1–6.
@@ -337,7 +363,8 @@ Zayit Héwil. Milletler Neshriyati, Beijing, 1990–1999.
 ISBN 7-105-00928-4 (vol. 1, 1990); 7-105-01431-8 (vol. 2, 1991);
 7-105-01692-2 (vol. 3, 1992); 7-105-02248-5 (vol. 4, 1994);
 7-105-02578-6 (vol. 5, 1996); 7-105-03227-8 (vol. 6, 1999).
-→ Attestation for words absent from [1]. Source of the usage map (pass 0).
+→ Attestation for words absent from [1]. Source of the usage map (pass 0) and
+of the old loanword spellings added in 5.0.0.
 
 **[3]** ئۇيغۇرچە - خەنزۇچە لۇغەت
 *Uyghurche–Xenzuche lughet*.
@@ -345,8 +372,8 @@ Sh.U.A.R. Milletler Til-Yéziq Xizmiti Komitéti (comp.); responsible editor
 Yaqup Muhemmetrozi. Milletler Neshriyati, Beijing, 2006. ISBN 7-105-07803-0.
 → Its table of countries, capitals and currencies only: the pre-reform
 spellings on the left-hand side of the country and capital rules in
-`imla_loan_map.tsv`, aligned against [4]. The dictionary's headwords have not
-been extracted or used.
+`imla_loan_map.tsv`, aligned against [4] and the appendix of [1].
+The dictionary's headwords have not been extracted or used.
 
 **[4]** ھازىرقى زامان ئۇيغۇر ئەدەبىي تىلىنىڭ ئىملا لۇغىتى (ئىملا ۋە تەلەپپۇز قائىدىسى)
 *Hazirqi zaman Uyghur edebiy tilining imla lughiti (imla we teleppuz qa'idisi)*.
